@@ -25,6 +25,13 @@
 <br />
 <br /> 
 
+### 💽&nbsp;DataBase Schema
+<p align="center">
+  <img src="https://github.com/codestates-beb/BEB-06-SECOND-04/blob/main/.github/schema.png" alt="schema.png" width="800" />
+</p>
+<br />
+<br /> 
+
 ---
 > ### 📦&nbsp;Version 
 ---
